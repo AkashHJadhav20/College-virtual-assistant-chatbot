@@ -1,0 +1,29 @@
+# OS / IDE
+.idea/
+.vscode/
+*.log
+
+# Python (if used)
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Android / Mobile
+build/
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# Node (if any backend / API)
+node_modules/
+
+# Model / data files (if large)
+*.h5
+*.pt
+*.pkl
+
+# Mac / Windows junk
+.DS_Store
+Thumbs.db
